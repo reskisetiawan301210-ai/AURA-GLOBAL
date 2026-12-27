@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 
+Disallow: /scratch/
+Disallow: /PLAN.md
+Disallow: /PORTFOLIO.md
+
 Sitemap: https://auraglobal.my.id/sitemap.xml
-
-

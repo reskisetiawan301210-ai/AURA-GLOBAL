@@ -6,26 +6,26 @@
   --navy: #0B1F3F;
   --navy-dark: #07152B;
   --navy-surface: #0F2A5C;
-  --blue: #1D6FE8;
-  --blue-hover: #1558C0;
-  --blue-light: #EBF3FE;
-  --blue-border: #D0E3FC;
+  --blue: #0B4CF2;
+  --blue-hover: #093CC2;
+  --blue-light: #EEF4FF;
+  --blue-border: #C7DBFF;
   --surface-bg: #FFFFFF;
-  --surface-alt: #F3F6FA;
-  --border-card: #E5ECF6;
+  --surface-alt: #F4F7FC;
+  --border-card: #E2EBF8;
   --text-main: #0B1F3F;
-  --text-body: #5A6A85;
-  --text-muted: #64748B;
+  --text-body: #475569;
+  --text-muted: #5E6E87;
 
   /* Backward compatibility for other subpages */
   --primary: #0B1F3F;
   --primary-dark: #07152B;
-  --primary-light: #EBF3FE;
-  --primary-border: #D0E3FC;
+  --primary-light: #EEF4FF;
+  --primary-border: #C7DBFF;
   --dark: #0B1F3F;
   --dark-slate: #07152B;
-  --body: #5A6A85;
-  --muted: #64748B;
+  --body: #475569;
+  --muted: #5E6E87;
 }
 
 html {
@@ -190,8 +190,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   box-shadow: 0 6px 18px -2px rgba(11, 31, 63, 0.18);
 }
 
-.btn-pill-blue {
-  background-color: var(--blue);
+.btn-pill-blue,
+.btn-pill-primary {
+  background: linear-gradient(135deg, #0B4CF2 0%, #1D6FE8 100%);
   color: #FFFFFF;
   border-radius: 9999px;
   font-weight: 600;
@@ -199,13 +200,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+  box-shadow: 0 4px 14px -2px rgba(11, 76, 242, 0.28);
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.btn-pill-blue:hover {
-  background-color: var(--blue-hover);
+.btn-pill-blue:hover,
+.btn-pill-primary:hover {
+  background: linear-gradient(135deg, #093CC2 0%, #1558C0 100%);
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px -2px rgba(29, 111, 232, 0.3);
+  box-shadow: 0 8px 22px -4px rgba(11, 76, 242, 0.38);
 }
 
 .btn-pill-outline {
@@ -236,9 +239,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   top: 50%;
   left: 55%;
   transform: translate(-50%, -50%);
-  width: 520px;
-  height: 380px;
-  background: radial-gradient(ellipse, rgba(235, 243, 254, 0.85) 0%, rgba(243, 246, 250, 0.4) 60%, rgba(255, 255, 255, 0) 80%);
+  width: 540px;
+  height: 400px;
+  background: radial-gradient(ellipse, rgba(11, 76, 242, 0.14) 0%, rgba(56, 189, 248, 0.08) 52%, rgba(255, 255, 255, 0) 76%);
   border-radius: 50%;
   pointer-events: none;
   z-index: 0;

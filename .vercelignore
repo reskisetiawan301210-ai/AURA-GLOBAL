@@ -1,0 +1,23 @@
+# Exclude internal planning docs, scratch files, and unused raw design drafts from Vercel deployment
+PLAN.md
+PORTFOLIO.md
+README.md
+scratch/
+node_modules/
+.git/
+*.psd
+*.ai
+*.tmp
+
+# Exclude orphaned heavy raw mockups (compressed .webp versions are deployed instead)
+assets/hero-illustration.png
+assets/hero-mockup-desktop.png
+assets/hero-mockup-mobile.png
+assets/portfolio-citumang-mockup.jpg
+assets/portfolio-motor-official.png
+assets/portfolio-sehat-official.png
+assets/portfolio-toko-official.png
+assets/portfolio-villa-official.png
+assets/ref-cta-banner.png
+assets/ref-hero-mockup.png
+assets/logo-512.png

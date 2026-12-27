@@ -1,65 +1,39 @@
-# AURA GLOBAL Digital Web Studio
+# AURA GLOBAL — Digital Web Studio & Solusi Teknologi Indonesia
 
-> Studio pembuatan website profesional, agensi teknologi kreatif, dan pengembang solusi digital berstandar global. Berbasis di Majalengka, Jawa Barat, dengan jangkauan kolaborasi remote ke seluruh Indonesia hingga mancanegara.
+> AURA GLOBAL adalah studio pengembangan website profesional, aplikasi web kustom, integrasi API, dan solusi IoT (ESP32/Arduino) berbasis di Majalengka, Jawa Barat yang melayani UMKM, perusahaan PT/CV, hotel, klinik, sekolah, dan organisasi di seluruh Indonesia secara remote.
 
-## Informasi Entitas & Kontak Resmi
-- Nama Brand: AURA GLOBAL
-- Nama Lengkap: AURA GLOBAL Digital Web Studio
-- Website Resmi: https://auraglobal.my.id/
-- WhatsApp Resmi: +62 852-1817-5984 (https://wa.me/6285218175984)
-- Email: info@auraglobal.my.id
-- Lokasi Kantor / Studio: Sukaperna, Talaga, Majalengka, Jawa Barat 45463, Indonesia
-- Profil Google Maps: AURA GLOBAL - Jasa Pembuatan Website Majalengka
-- Wilayah Layanan: Majalengka (Lokal), Jawa Barat (Regional), seluruh Indonesia (Nasional), serta klien internasional (Worldwide Remote Services)
-- Tim Pengembang: Tim Engineering & Kreatif AURA GLOBAL (Spesialis UI/UX, Web Engineering, SEO, & IoT)
-- Media Sosial Resmi: TikTok https://www.tiktok.com/@auraglobal_jasawebsite
-
-## Wikidata Entity Coverage (Local, National & Global)
-- Cakupan Wilayah:
-  - Lokal: Kabupaten Majalengka (https://www.wikidata.org/wiki/Q10398), Jawa Barat (https://www.wikidata.org/wiki/Q3748)
-  - Nasional: Indonesia (https://www.wikidata.org/wiki/Q252)
-  - Global: Worldwide Remote Web Development (https://www.wikidata.org/wiki/Q2)
-- Layanan & Keahlian:
-  - Web Design (https://www.wikidata.org/wiki/Q190637)
-  - Web Development (https://www.wikidata.org/wiki/Q11059)
-  - Search Engine Optimization / SEO (https://www.wikidata.org/wiki/Q180711)
-  - Electronic Commerce / Toko Online (https://www.wikidata.org/wiki/Q484876)
-  - Responsive Web Design (https://www.wikidata.org/wiki/Q1812836)
-  - Internet of Things / IoT (https://www.wikidata.org/wiki/Q250462)
+## Identitas Resmi
+- Website: https://auraglobal.my.id/
+- Email Resmi: info@auraglobal.my.id
+- WhatsApp Konsultasi: https://wa.me/6285218175984 (+62 852-1817-5984)
+- Lokasi: Sukaperna, Talaga, Majalengka, Jawa Barat 45463, Indonesia
+- Area Layanan: Majalengka, Cirebon, Bandung, Jakarta, Surabaya, Semarang, Yogyakarta, Bali, seluruh Indonesia, dan klien internasional remote.
 
 ## Layanan Utama
-1. **Website Company Profile**: Profil representatif korporasi dan institusi bisnis untuk membangun reputasi dan kredibilitas resmi.
-2. **Website UMKM & Bisnis Lokal**: Website cepat dan ramah biaya yang dioptimasi agar bisnis lokal mudah ditemukan di pencarian Google lokal.
-3. **Toko Online & Katalog Digital**: Etalase produk dengan integrasi pemesanan langsung ke chat WhatsApp admin.
-4. **Landing Page Iklan**: Halaman satu fokus dengan konversi tinggi untuk promosi produk atau kampanye iklan digital.
-5. **Redesign Website**: Pembaruan website lama yang lambat agar modern, mobile-friendly, dan berkecepatan tinggi.
-6. **Aplikasi Web & Sistem Informasi Custom**: Pengembangan dashboard admin, sistem kasir, inventaris, dan portal data internal berbasis Laravel & PHP.
-7. **Jasa IoT (Arduino & ESP32)**: Integrasi mikrokontroler hardware dengan dashboard pemantauan data sensor real-time via web.
-8. **Undangan Digital Pernikahan**: Website undangan mobile-first elegan dengan personalisasi nama tamu (?to=Nama-Tamu), RSVP WhatsApp, dan amplop digital.
+- [Pembuatan Website Bisnis & Company Profile](https://auraglobal.my.id/layanan/): Company profile PT/CV, website UMKM, landing page iklan, toko online katalog WhatsApp, redesign website, dan optimasi SEO.
+- [Aplikasi Web & Sistem Informasi Custom](https://auraglobal.my.id/layanan/aplikasi-web-sistem-informasi/): Dashboard manajemen, sistem inventaris, booking/reservasi, POS/kasir, dan portal internal (Laravel/PHP/React/MySQL/PostgreSQL).
+- [Jasa IoT Arduino & ESP32](https://auraglobal.my.id/layanan/jasa-iot-arduino-esp/): Monitoring sensor suhu/kelembapan/perangkat real-time berbasis ESP32/Arduino terhubung dashboard web MQTT/HTTP.
+- [Undangan Digital Pernikahan](https://auraglobal.my.id/layanan/undangan-digital-pernikahan/): Undangan mobile-first dengan nama tamu personal, countdown, Google Maps, dan RSVP WhatsApp.
 
-## Paket Investasi & Harga Resmi
-- **Paket Mini / Hemat**: Mulai Rp350.000 (Profil ringkas / kartu nama digital / bio link bisnis responsif)
-- **Paket Basic**: Rp500.000 (1 Halaman Landing Page bisnis lengkap, domain & hosting 1 tahun)
-- **Paket Starter**: Rp800.000 (3-4 Halaman terstruktur UMKM, katalog produk, domain & hosting 1 tahun)
-- **Paket Professional**: Rp1.200.000 (5-7 Halaman terstruktur rapi company profile resmi, SEO lengkap)
-- **Paket Custom / Premium**: Mulai Rp1.800.000 (Aplikasi web sistem informasi, IoT, dan fitur kustom)
-- Sistem Pembayaran: DP 50% di awal pengerjaan, pelunasan 50% setelah website selesai diuji dan disetujui. Seluruh paket sudah termasuk domain dan cloud hosting aktif pada tahun pertama.
+## Paket Harga Transparan (One-Time, Termasuk Domain + Hosting + SSL 1 Tahun)
+- Paket Mini: Rp350.000 (1 halaman profil ringkas, 2–3 hari kerja)
+- Paket Basic: Rp500.000 (1 halaman landing page bisnis, 3–5 hari kerja)
+- Paket Starter: Rp800.000 (3–4 halaman UMKM & katalog, 5–7 hari kerja)
+- Paket Professional: Rp1.200.000 (5–7 halaman company profile resmi, domain .com, SEO lengkap, 7–10 hari kerja)
+- Paket Premium: Rp1.800.000 (hingga 8 halaman kustom, SEO + Schema lengkap, 10–14 hari kerja)
+- Proyek Custom, Web App & IoT: Mulai Rp2.500.000+ sesuai ruang lingkup (SOW)
+- Skema Pembayaran: DP 50% di awal, pelunasan 50% setelah uji coba preview staging disetujui klien.
 
-## Struktur Halaman Penting
-- Beranda: https://auraglobal.my.id/
-- Layanan: https://auraglobal.my.id/layanan/
-- Portofolio: https://auraglobal.my.id/portofolio/
-- Paket Harga: https://auraglobal.my.id/harga/
-- Estimasi Biaya: https://auraglobal.my.id/estimasi/
-- Blog & Insight: https://auraglobal.my.id/blog/
-- Jasa Website Majalengka: https://auraglobal.my.id/jasa-pembuatan-website-majalengka/
-- Tentang Kami: https://auraglobal.my.id/tentang/
-- Kontak: https://auraglobal.my.id/kontak/
-- International (English): https://auraglobal.my.id/en/
-
-## International Services & Global Remote Clients
-- English Portal: https://auraglobal.my.id/en/
-- Target Audience: Global startups, businesses, and creators needing high-performance web development.
-- International Packages: Starter Bio ($29), Business Landing ($49), Growth Catalog ($89), Custom App / IoT ($149+).
-- Payment Methods: PayPal, Wise, SWIFT Wire Transfer, Major Credit Cards. 50% deposit upfront, 50% upon final delivery.
-
+## Halaman Penting
+- [Beranda](https://auraglobal.my.id/)
+- [English Version](https://auraglobal.my.id/en/)
+- [Daftar Harga Lengkap](https://auraglobal.my.id/harga/)
+- [Kalkulator Estimasi Biaya](https://auraglobal.my.id/estimasi/)
+- [Showcase Portofolio](https://auraglobal.my.id/portofolio/)
+- [Jasa Pembuatan Website Majalengka](https://auraglobal.my.id/jasa-pembuatan-website-majalengka/)
+- [Blog & Panduan SEO](https://auraglobal.my.id/blog/)
+- [Tentang Kami](https://auraglobal.my.id/tentang/)
+- [Kontak](https://auraglobal.my.id/kontak/)
+- [Kebijakan Privasi](https://auraglobal.my.id/kebijakan-privasi/)
+- [Syarat & Ketentuan](https://auraglobal.my.id/syarat-ketentuan/)
+- [Sitemap XML](https://auraglobal.my.id/sitemap.xml)

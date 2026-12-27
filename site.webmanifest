@@ -1,11 +1,11 @@
 {
   "name": "AURA GLOBAL",
   "short_name": "AURA GLOBAL",
-  "description": "Jasa Pembuatan Website Profesional & Solusi Digital Majalengka",
+  "description": "Jasa Pembuatan Website Profesional, Aplikasi Web & Solusi Digital Indonesia",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
-  "theme_color": "#5300B7",
+  "theme_color": "#0B1F3F",
   "icons": [
     {
       "src": "/favicon-48x48.png",
